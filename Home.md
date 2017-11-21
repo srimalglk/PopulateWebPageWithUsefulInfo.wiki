@@ -12,6 +12,8 @@ Welcome to the PopulateWebPageWithUsefulInfo wiki!
 
 ## Cost
 
+[Pay As You Go](https://www.pcapredict.com/pricing/price-per-lookup) - £500 - < 4p a service
+
 ***
 
 
