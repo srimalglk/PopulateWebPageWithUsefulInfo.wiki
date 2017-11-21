@@ -5,7 +5,7 @@ Welcome to the PopulateWebPageWithUsefulInfo wiki!
 
 ## **Decisioning** 
 - Credit Score
-## **Decisioning** 
+## **Business Ownership** 
 - enables you to access information about both the immediate shareholders of a company and the ultimate beneficial owners.
 ## **Business Profile**
 * make it easy for customers to sign-up by auto-populating business data
